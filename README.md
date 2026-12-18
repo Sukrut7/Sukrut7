@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Sukrut Deshmukh 👋</h1>
-<h3 align="center">Data & Analytics Engineer @ Ecozen</h3>
+<h3 align="center">Data & Analytics Engineer</h3>
 
 I design and run the data and API layer behind Ecozen's Ecofrost product line — from scheduled analytics pipelines pulling live telemetry, to the FastAPI services and React dashboards that operations teams use every day, to the ML models that diagnose equipment faults.
 
