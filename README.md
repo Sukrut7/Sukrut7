@@ -1,5 +1,5 @@
 <h1 align="center">Ecozen — Data & Analytics Engineering</h1>
-<h3 align="center">Telemetry Pipelines, Diagnostic ML, Operations Platforms & Production APIs</h3>
+<h3 align="center">Data Pipelines, Diagnostic ML, Operations Platforms & Production APIs</h3>
 
 Engineering workspace powering Ecozen's **Ecofrost**, **Ecozen GTI**, **Ecozen AC**, and **SAP** data ecosystems — from scheduled telemetry pipelines and fault-diagnostic ML models to full-stack operations platforms and real-time device dashboards.
 
